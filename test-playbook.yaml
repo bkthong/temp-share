@@ -1,0 +1,6 @@
+- name: My First play
+  hosts: all
+  tasks:
+  # simple task to say hello for each host in inventory
+  - ansible.builtin.debug:
+      msg: Hallo
